@@ -1,0 +1,49 @@
+$font-name: 'Rubik';
+
+@font-face {
+    font-family: $font-name;
+    src: url('/src/fonts/#{$font-name}-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $font-name;
+    src: url('/src/fonts/#{$font-name}-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $font-name;
+    src: url('/src/fonts/#{$font-name}-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $font-name;
+    src: url('/src/fonts/#{$font-name}-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+.HelloContainer {
+    display: flex;
+    align-items: center;
+    font-family: $font-name, sans-serif;
+
+    h2 {
+        font-weight: 500;
+    }
+}
